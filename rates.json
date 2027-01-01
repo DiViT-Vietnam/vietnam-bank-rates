@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T11:25:19.031251+00:00",
+  "fetchedAt": "2027-01-01T08:19:34.037025+00:00",
   "result": [
     {
       "bank": "VRB",
@@ -8,29 +8,8 @@
     },
     {
       "bank": "Vietcombank",
-      "ok": true,
-      "date": "2026-12-31T15:40:55+07:00",
-      "time": "",
-      "rows": [
-        {
-          "currency": "USD",
-          "cash": 25790.0,
-          "transfer": 25820.0,
-          "sell": 26200.0
-        },
-        {
-          "currency": "EUR",
-          "cash": 26803.97,
-          "transfer": 27074.72,
-          "sell": 28217.56
-        },
-        {
-          "currency": "RUB",
-          "cash": null,
-          "transfer": 292.93,
-          "sell": 324.26
-        }
-      ]
+      "ok": false,
+      "error": "Quotation not dated today: 2026-12-31T23:00:00+07:00"
     },
     {
       "bank": "BIDV",
